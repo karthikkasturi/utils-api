@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  utils-api:
+    container_name: utils-api
+    build: .
+    ports:
+      - "3099:3099"
+    volumes:
+      - .:/app
+    environment:
+      - NODE_ENV=production
+      - PORT=3099
+
